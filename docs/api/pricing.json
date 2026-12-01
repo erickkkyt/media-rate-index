@@ -39,7 +39,10 @@
       "source_rate": 0.039,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -55,7 +58,10 @@
       "source_rate": 0.039,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -71,7 +77,10 @@
       "source_rate": 0.044,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -81,13 +90,16 @@
       "output_seconds": null,
       "reference_seconds": 0,
       "audio": "model default",
-      "usd_per_output": 0.014,
+      "usd_per_output": 0.02,
       "event_usd_per_output": null,
-      "source": "https://beatapi.io/pricing.md",
-      "source_rate": 0.014,
+      "source": "https://docs.beatapi.io/api-reference/image-api/seedream-5-5",
+      "source_rate": 0.02,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -97,13 +109,16 @@
       "output_seconds": null,
       "reference_seconds": 0,
       "audio": "model default",
-      "usd_per_output": 0.014,
+      "usd_per_output": 0.02,
       "event_usd_per_output": null,
-      "source": "https://beatapi.io/pricing.md",
-      "source_rate": 0.014,
+      "source": "https://docs.beatapi.io/api-reference/image-api/seedream-5-5",
+      "source_rate": 0.02,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -113,13 +128,16 @@
       "output_seconds": null,
       "reference_seconds": 0,
       "audio": "model default",
-      "usd_per_output": 0.024,
+      "usd_per_output": 0.035,
       "event_usd_per_output": null,
-      "source": "https://beatapi.io/pricing.md",
-      "source_rate": 0.024,
+      "source": "https://docs.beatapi.io/api-reference/image-api/seedream-5-5",
+      "source_rate": 0.035,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Per-image price",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -135,7 +153,10 @@
       "source_rate": 0.16,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -151,7 +172,10 @@
       "source_rate": 0.32,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -167,7 +191,10 @@
       "source_rate": 0.24,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -183,7 +210,10 @@
       "source_rate": 0.48,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -199,7 +229,10 @@
       "source_rate": 0.376,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -215,7 +248,10 @@
       "source_rate": 0.752,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -231,7 +267,10 @@
       "source_rate": 0.4,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -247,7 +286,10 @@
       "source_rate": 0.8,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -263,7 +305,10 @@
       "source_rate": 0.508965,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -279,7 +324,10 @@
       "source_rate": 0.618004,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -295,7 +343,10 @@
       "source_rate": 1.027311,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -311,7 +362,10 @@
       "source_rate": 1.2474,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -327,7 +381,10 @@
       "source_rate": 2.562695,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -343,7 +400,10 @@
       "source_rate": 3.107363,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -359,7 +419,10 @@
       "source_rate": 5.225889,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -375,7 +438,10 @@
       "source_rate": 6.4152,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -391,7 +457,10 @@
       "source_rate": 0.409385,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -407,7 +476,10 @@
       "source_rate": 0.485575,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -423,7 +495,10 @@
       "source_rate": 0.826316,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -439,7 +514,10 @@
       "source_rate": 0.9801,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -455,7 +533,10 @@
       "source_rate": 0.135995,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -471,7 +552,10 @@
       "source_rate": 0.171991,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -487,7 +571,10 @@
       "source_rate": 0.28799,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -503,7 +590,10 @@
       "source_rate": 0.360013,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -519,7 +609,10 @@
       "source_rate": 0.3,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -535,7 +628,10 @@
       "source_rate": 0.4,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -551,7 +647,10 @@
       "source_rate": 0.9,
       "source_unit": "USD per example",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -567,7 +666,10 @@
       "source_rate": 0.774512,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -583,7 +685,10 @@
       "source_rate": 0.927006,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -599,7 +704,10 @@
       "source_rate": 1.5633,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -615,7 +723,10 @@
       "source_rate": 1.8711,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -631,7 +742,10 @@
       "source_rate": 3.869168,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -647,7 +761,10 @@
       "source_rate": 4.610925,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -663,7 +780,10 @@
       "source_rate": 6.612759,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -679,7 +799,10 @@
       "source_rate": 8.139285,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -695,7 +818,10 @@
       "source_rate": 0.4777,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -711,7 +837,10 @@
       "source_rate": 0.580041,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -727,7 +856,10 @@
       "source_rate": 1.027311,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -743,7 +875,10 @@
       "source_rate": 1.2474,
       "source_unit": "USD per example",
       "notes": "Published 8-second budget example; Seedance pixel area can affect settlement.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Budget example",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -759,7 +894,10 @@
       "source_rate": 0.1028,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.0976
     },
     {
       "model": "Seedance 2.5",
@@ -775,7 +913,10 @@
       "source_rate": 0.2311,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.2196
     },
     {
       "model": "Seedance 2.5",
@@ -791,7 +932,10 @@
       "source_rate": 0.5686,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.5401
     },
     {
       "model": "Seedance 2.0",
@@ -807,7 +951,10 @@
       "source_rate": 0.0703,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.0675
     },
     {
       "model": "Seedance 2.0",
@@ -823,7 +970,10 @@
       "source_rate": 0.1512,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.1461
     },
     {
       "model": "Seedance 2.0",
@@ -839,7 +989,10 @@
       "source_rate": 0.3742,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.3653
     },
     {
       "model": "Seedance 2.0",
@@ -855,7 +1008,10 @@
       "source_rate": 0.7776,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.741
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -871,7 +1027,10 @@
       "source_rate": 0.0562,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.0543
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -887,7 +1046,10 @@
       "source_rate": 0.1209,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.1169
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -903,7 +1065,10 @@
       "source_rate": 0.0672,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -919,7 +1084,10 @@
       "source_rate": 0.1512,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -935,7 +1103,10 @@
       "source_rate": 0.156,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -951,7 +1122,10 @@
       "source_rate": 0.1,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -967,7 +1141,10 @@
       "source_rate": 0.12,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -983,7 +1160,10 @@
       "source_rate": 0.0756,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -999,7 +1179,10 @@
       "source_rate": 0.0351,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1015,7 +1198,10 @@
       "source_rate": 0.216,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1031,7 +1217,10 @@
       "source_rate": 0.1215,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1047,23 +1236,10 @@
       "source_rate": 0.1215,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
-    },
-    {
-      "model": "Seedance 2.5 Flash",
-      "media": "Video",
-      "provider": "Sume",
-      "resolution": "1080p",
-      "output_seconds": 8,
-      "reference_seconds": 0,
-      "audio": "model default",
-      "usd_per_output": 4.5488,
-      "event_usd_per_output": null,
-      "source": "https://www.sume.com/pricing",
-      "source_rate": 0.5686,
-      "source_unit": "USD/output second",
-      "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -1079,7 +1255,10 @@
       "source_rate": 0.13,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -1095,7 +1274,10 @@
       "source_rate": 0.08,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1111,7 +1293,10 @@
       "source_rate": 0.079,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1127,7 +1312,10 @@
       "source_rate": 0.02,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1143,7 +1331,10 @@
       "source_rate": 0.035,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1159,7 +1350,10 @@
       "source_rate": 0.02,
       "source_unit": "USD/image",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1175,7 +1369,10 @@
       "source_rate": 0.09,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1191,7 +1388,10 @@
       "source_rate": 0.21,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1207,7 +1407,10 @@
       "source_rate": 0.52,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1223,7 +1426,10 @@
       "source_rate": 0.059,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1239,7 +1445,10 @@
       "source_rate": 0.15,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1255,7 +1464,10 @@
       "source_rate": 0.34,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -1271,7 +1483,10 @@
       "source_rate": 0.085,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -1287,7 +1502,10 @@
       "source_rate": 0.185,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -1303,7 +1521,10 @@
       "source_rate": 0.1,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -1319,7 +1540,10 @@
       "source_rate": 0.11,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Veo 3.1 Fast",
@@ -1335,7 +1559,10 @@
       "source_rate": 0.29,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -1351,7 +1578,10 @@
       "source_rate": 0.08,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -1367,7 +1597,10 @@
       "source_rate": 0.15,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -1383,7 +1616,10 @@
       "source_rate": 0.4,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0",
@@ -1399,7 +1635,10 @@
       "source_rate": 0.83,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -1415,7 +1654,10 @@
       "source_rate": 0.05,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Fast",
@@ -1431,7 +1673,10 @@
       "source_rate": 0.11,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -1447,7 +1692,10 @@
       "source_rate": 0.03,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.0 Mini",
@@ -1463,7 +1711,10 @@
       "source_rate": 0.05,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -1479,7 +1730,10 @@
       "source_rate": 0.045,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "MiniMax H3",
@@ -1495,7 +1749,10 @@
       "source_rate": 0.08,
       "source_unit": "USD/billed second",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1511,7 +1768,10 @@
       "source_rate": 0.0192,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1527,7 +1787,10 @@
       "source_rate": 0.0192,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedream 5.5",
@@ -1543,7 +1806,10 @@
       "source_rate": 0.0336,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1559,7 +1825,10 @@
       "source_rate": 0.04,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1575,7 +1844,10 @@
       "source_rate": 0.04,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Nano Banana Pro",
@@ -1591,7 +1863,10 @@
       "source_rate": 0.08,
       "source_unit": "USD/image",
       "notes": "Listed route; a successful fallback can cost more.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 1,
+      "rate_basis": "Listed route",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1607,7 +1882,10 @@
       "source_rate": 0.1028,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1623,7 +1901,10 @@
       "source_rate": 0.2312,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1639,7 +1920,10 @@
       "source_rate": 0.14,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1655,7 +1939,10 @@
       "source_rate": 0.315,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1671,7 +1958,10 @@
       "source_rate": 0.79,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1682,12 +1972,15 @@
       "reference_seconds": 0,
       "audio": "model default",
       "usd_per_output": 1.44,
-      "event_usd_per_output": null,
+      "event_usd_per_output": 1.296,
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "source_rate": 0.18,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.162
     },
     {
       "model": "Seedance 2.5",
@@ -1698,12 +1991,15 @@
       "reference_seconds": 0,
       "audio": "model default",
       "usd_per_output": 2.88,
-      "event_usd_per_output": null,
+      "event_usd_per_output": 2.592,
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "source_rate": 0.36,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.324
     },
     {
       "model": "Seedance 2.5",
@@ -1714,12 +2010,15 @@
       "reference_seconds": 0,
       "audio": "model default",
       "usd_per_output": 7.2,
-      "event_usd_per_output": null,
+      "event_usd_per_output": 6.48,
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "source_rate": 0.9,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.81
     },
     {
       "model": "Seedance 2.5",
@@ -1730,12 +2029,15 @@
       "reference_seconds": 0,
       "audio": "model default",
       "usd_per_output": 14.4,
-      "event_usd_per_output": null,
+      "event_usd_per_output": 12.96,
       "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
       "source_rate": 1.8,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 1.62
     },
     {
       "model": "Seedance 2.5",
@@ -1751,7 +2053,10 @@
       "source_rate": 0.2205,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1767,7 +2072,10 @@
       "source_rate": 0.473,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1783,7 +2091,10 @@
       "source_rate": 1.164,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1799,7 +2110,10 @@
       "source_rate": 1.84,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1811,11 +2125,14 @@
       "audio": "model default",
       "usd_per_output": 0.824,
       "event_usd_per_output": null,
-      "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "source": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
       "source_rate": 0.103,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1827,11 +2144,14 @@
       "audio": "model default",
       "usd_per_output": 1.848,
       "event_usd_per_output": null,
-      "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "source": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
       "source_rate": 0.231,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1843,11 +2163,14 @@
       "audio": "model default",
       "usd_per_output": 4.552,
       "event_usd_per_output": null,
-      "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "source": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
       "source_rate": 0.569,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1859,11 +2182,14 @@
       "audio": "model default",
       "usd_per_output": 7.312,
       "event_usd_per_output": null,
-      "source": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "source": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
       "source_rate": 0.914,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1873,13 +2199,16 @@
       "output_seconds": 8,
       "reference_seconds": 0,
       "audio": "model default",
-      "usd_per_output": 0.8224,
+      "usd_per_output": 0.822402,
       "event_usd_per_output": null,
-      "source": "https://openrouter.ai/blog/insights/seedance-2-5-review/",
-      "source_rate": 0.1028,
+      "source": "https://openrouter.ai/api/v1/videos/models",
+      "source_rate": 0.10280025,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1891,11 +2220,14 @@
       "audio": "model default",
       "usd_per_output": 1.84896,
       "event_usd_per_output": null,
-      "source": "https://openrouter.ai/blog/insights/seedance-2-5-review/",
+      "source": "https://openrouter.ai/api/v1/videos/models",
       "source_rate": 0.23112,
       "source_unit": "USD/output second",
       "notes": "Estimated from the published landscape token equivalent.",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1911,7 +2243,10 @@
       "source_rate": 0.4304,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1927,7 +2262,10 @@
       "source_rate": 0.9676,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1943,7 +2281,10 @@
       "source_rate": 0.085,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1959,7 +2300,10 @@
       "source_rate": 0.19,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1975,7 +2319,10 @@
       "source_rate": 0.475,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5",
@@ -1986,12 +2333,15 @@
       "reference_seconds": 8,
       "audio": "model default",
       "usd_per_output": 1.76,
-      "event_usd_per_output": null,
-      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "event_usd_per_output": 1.584,
+      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/reference-to-video",
       "source_rate": 0.11,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.099
     },
     {
       "model": "Seedance 2.5",
@@ -2002,12 +2352,15 @@
       "reference_seconds": 8,
       "audio": "model default",
       "usd_per_output": 3.52,
-      "event_usd_per_output": null,
-      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "event_usd_per_output": 3.168,
+      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/reference-to-video",
       "source_rate": 0.22,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.198
     },
     {
       "model": "Seedance 2.5",
@@ -2018,12 +2371,15 @@
       "reference_seconds": 8,
       "audio": "model default",
       "usd_per_output": 8.8,
-      "event_usd_per_output": null,
-      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "event_usd_per_output": 7.92,
+      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/reference-to-video",
       "source_rate": 0.55,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.495
     },
     {
       "model": "Seedance 2.5",
@@ -2034,12 +2390,15 @@
       "reference_seconds": 8,
       "audio": "model default",
       "usd_per_output": 17.6,
-      "event_usd_per_output": null,
-      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video",
+      "event_usd_per_output": 15.84,
+      "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/reference-to-video",
       "source_rate": 1.1,
       "source_unit": "USD/input + output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 16,
+      "rate_basis": "Listed rate",
+      "event_source_rate": 0.99
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -2055,7 +2414,10 @@
       "source_rate": 0.1345,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     },
     {
       "model": "Seedance 2.5 Flash",
@@ -2071,7 +2433,10 @@
       "source_rate": 0.3024,
       "source_unit": "USD/output second",
       "notes": "",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "billed_units": 8,
+      "rate_basis": "Token estimate",
+      "event_source_rate": null
     }
   ],
   "funding": {

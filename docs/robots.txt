@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erickkkyt.github.io/media-rate-index/sitemap.xml
