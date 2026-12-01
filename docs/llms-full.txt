@@ -1,0 +1,152 @@
+# Media Rate Index
+
+Public rates and billing documentation audit maintained by BeatAPI. USD, before tax. Checked 2026-12-02.
+
+- https://erickkkyt.github.io/media-rate-index/
+- https://erickkkyt.github.io/media-rate-index/models/seedance-2-5/
+- https://erickkkyt.github.io/media-rate-index/models/seedance-2-5-flash/
+- https://erickkkyt.github.io/media-rate-index/models/seedance-2-0/
+- https://erickkkyt.github.io/media-rate-index/models/seedance-2-0-fast/
+- https://erickkkyt.github.io/media-rate-index/models/seedance-2-0-mini/
+- https://erickkkyt.github.io/media-rate-index/models/minimax-h3/
+- https://erickkkyt.github.io/media-rate-index/models/veo-3-1-fast/
+- https://erickkkyt.github.io/media-rate-index/models/seedream-5-5/
+- https://erickkkyt.github.io/media-rate-index/models/nano-banana-pro/
+- https://erickkkyt.github.io/media-rate-index/audits/vidlab/
+- https://erickkkyt.github.io/media-rate-index/audits/sume/
+- https://erickkkyt.github.io/media-rate-index/audits/openrouter/
+- https://erickkkyt.github.io/media-rate-index/methodology/
+- https://erickkkyt.github.io/media-rate-index/changelog/
+- https://erickkkyt.github.io/media-rate-index/compare/beatapi-vs-vidlab/
+- https://erickkkyt.github.io/media-rate-index/compare/beatapi-vs-sume/
+- https://erickkkyt.github.io/media-rate-index/api/pricing.json
+
+Model | Resolution | Output seconds | Reference seconds | Provider | USD per output | Source
+Nano Banana Pro | 1K | one image | 0 | BeatAPI | 0.039 | https://beatapi.io/pricing.md
+Nano Banana Pro | 2K | one image | 0 | BeatAPI | 0.039 | https://beatapi.io/pricing.md
+Nano Banana Pro | 4K | one image | 0 | BeatAPI | 0.044 | https://beatapi.io/pricing.md
+Seedream 5.5 | 1K | one image | 0 | BeatAPI | 0.014 | https://beatapi.io/pricing.md
+Seedream 5.5 | 1.5K | one image | 0 | BeatAPI | 0.014 | https://beatapi.io/pricing.md
+Seedream 5.5 | 2K | one image | 0 | BeatAPI | 0.024 | https://beatapi.io/pricing.md
+MiniMax H3 | 480p | 8 | 0 | BeatAPI | 0.16 | https://beatapi.io/pricing.md
+MiniMax H3 | 480p | 8 | 8 | BeatAPI | 0.32 | https://beatapi.io/pricing.md
+MiniMax H3 | 768p | 8 | 0 | BeatAPI | 0.24 | https://beatapi.io/pricing.md
+MiniMax H3 | 768p | 8 | 8 | BeatAPI | 0.48 | https://beatapi.io/pricing.md
+MiniMax H3 | 1080p | 8 | 0 | BeatAPI | 0.376 | https://beatapi.io/pricing.md
+MiniMax H3 | 1080p | 8 | 8 | BeatAPI | 0.752 | https://beatapi.io/pricing.md
+MiniMax H3 | 2K | 8 | 0 | BeatAPI | 0.4 | https://beatapi.io/pricing.md
+MiniMax H3 | 2K | 8 | 8 | BeatAPI | 0.8 | https://beatapi.io/pricing.md
+Seedance 2.0 | 480p | 8 | 0 | BeatAPI | 0.508965 | https://beatapi.io/pricing.md
+Seedance 2.0 | 480p | 8 | 8 | BeatAPI | 0.618004 | https://beatapi.io/pricing.md
+Seedance 2.0 | 720p | 8 | 0 | BeatAPI | 1.027311 | https://beatapi.io/pricing.md
+Seedance 2.0 | 720p | 8 | 8 | BeatAPI | 1.2474 | https://beatapi.io/pricing.md
+Seedance 2.0 | 1080p | 8 | 0 | BeatAPI | 2.562695 | https://beatapi.io/pricing.md
+Seedance 2.0 | 1080p | 8 | 8 | BeatAPI | 3.107363 | https://beatapi.io/pricing.md
+Seedance 2.0 | 4K | 8 | 0 | BeatAPI | 5.225889 | https://beatapi.io/pricing.md
+Seedance 2.0 | 4K | 8 | 8 | BeatAPI | 6.4152 | https://beatapi.io/pricing.md
+Seedance 2.0 Fast | 480p | 8 | 0 | BeatAPI | 0.409385 | https://beatapi.io/pricing.md
+Seedance 2.0 Fast | 480p | 8 | 8 | BeatAPI | 0.485575 | https://beatapi.io/pricing.md
+Seedance 2.0 Fast | 720p | 8 | 0 | BeatAPI | 0.826316 | https://beatapi.io/pricing.md
+Seedance 2.0 Fast | 720p | 8 | 8 | BeatAPI | 0.9801 | https://beatapi.io/pricing.md
+Seedance 2.0 Mini | 480p | 8 | 0 | BeatAPI | 0.135995 | https://beatapi.io/pricing.md
+Seedance 2.0 Mini | 480p | 8 | 8 | BeatAPI | 0.171991 | https://beatapi.io/pricing.md
+Seedance 2.0 Mini | 720p | 8 | 0 | BeatAPI | 0.28799 | https://beatapi.io/pricing.md
+Seedance 2.0 Mini | 720p | 8 | 8 | BeatAPI | 0.360013 | https://beatapi.io/pricing.md
+Veo 3.1 Fast | 720p | 8 | 0 | BeatAPI | 0.3 | https://beatapi.io/pricing.md
+Veo 3.1 Fast | 1080p | 8 | 0 | BeatAPI | 0.4 | https://beatapi.io/pricing.md
+Veo 3.1 Fast | 4K | 8 | 0 | BeatAPI | 0.9 | https://beatapi.io/pricing.md
+Seedance 2.5 | 480p | 8 | 0 | BeatAPI | 0.774512 | https://beatapi.io/pricing.md
+Seedance 2.5 | 480p | 8 | 8 | BeatAPI | 0.927006 | https://beatapi.io/pricing.md
+Seedance 2.5 | 720p | 8 | 0 | BeatAPI | 1.5633 | https://beatapi.io/pricing.md
+Seedance 2.5 | 720p | 8 | 8 | BeatAPI | 1.8711 | https://beatapi.io/pricing.md
+Seedance 2.5 | 1080p | 8 | 0 | BeatAPI | 3.869168 | https://beatapi.io/pricing.md
+Seedance 2.5 | 1080p | 8 | 8 | BeatAPI | 4.610925 | https://beatapi.io/pricing.md
+Seedance 2.5 | 4K | 8 | 0 | BeatAPI | 6.612759 | https://beatapi.io/pricing.md
+Seedance 2.5 | 4K | 8 | 8 | BeatAPI | 8.139285 | https://beatapi.io/pricing.md
+Seedance 2.5 Flash | 480p | 8 | 0 | BeatAPI | 0.4777 | https://beatapi.io/pricing.md
+Seedance 2.5 Flash | 480p | 8 | 8 | BeatAPI | 0.580041 | https://beatapi.io/pricing.md
+Seedance 2.5 Flash | 720p | 8 | 0 | BeatAPI | 1.027311 | https://beatapi.io/pricing.md
+Seedance 2.5 Flash | 720p | 8 | 8 | BeatAPI | 1.2474 | https://beatapi.io/pricing.md
+Seedance 2.5 | 480p | 8 | 0 | Sume | 0.8224 | https://www.sume.com/pricing
+Seedance 2.5 | 720p | 8 | 0 | Sume | 1.8488 | https://www.sume.com/pricing
+Seedance 2.5 | 1080p | 8 | 0 | Sume | 4.5488 | https://www.sume.com/pricing
+Seedance 2.0 | 480p | 8 | 0 | Sume | 0.5624 | https://www.sume.com/pricing
+Seedance 2.0 | 720p | 8 | 0 | Sume | 1.2096 | https://www.sume.com/pricing
+Seedance 2.0 | 1080p | 8 | 0 | Sume | 2.9936 | https://www.sume.com/pricing
+Seedance 2.0 | 4K | 8 | 0 | Sume | 6.2208 | https://www.sume.com/pricing
+Seedance 2.0 Fast | 480p | 8 | 0 | Sume | 0.4496 | https://www.sume.com/pricing
+Seedance 2.0 Fast | 720p | 8 | 0 | Sume | 0.9672 | https://www.sume.com/pricing
+Seedance 2.5 Flash | 480p | 8 | 0 | Sume | 0.5376 | https://www.sume.com/pricing
+Seedance 2.5 Flash | 720p | 8 | 0 | Sume | 1.2096 | https://www.sume.com/pricing
+MiniMax H3 | 4K | 8 | 0 | Sume | 1.248 | https://www.sume.com/pricing
+Veo 3.1 Fast | 720p | 8 | 0 | Sume | 0.8 | https://www.sume.com/pricing
+Veo 3.1 Fast | 1080p | 8 | 0 | Sume | 0.96 | https://www.sume.com/pricing
+Seedance 2.0 Mini | 720p | 8 | 0 | Sume | 0.6048 | https://www.sume.com/pricing
+Seedance 2.0 Mini | 480p | 8 | 0 | Sume | 0.2808 | https://www.sume.com/pricing
+Nano Banana Pro | 4K | one image | 0 | Sume | 0.216 | https://www.sume.com/pricing
+Nano Banana Pro | 2K | one image | 0 | Sume | 0.1215 | https://www.sume.com/pricing
+Nano Banana Pro | 1K | one image | 0 | Sume | 0.1215 | https://www.sume.com/pricing
+Seedance 2.5 Flash | 1080p | 8 | 0 | Sume | 4.5488 | https://www.sume.com/pricing
+MiniMax H3 | 2K | 8 | 0 | Sume | 1.04 | https://www.sume.com/pricing
+MiniMax H3 | 768p | 8 | 0 | Sume | 0.64 | https://www.sume.com/pricing
+Seedream 5.5 | 4K | one image | 0 | Sume | 0.079 | https://www.sume.com/pricing
+Seedream 5.5 | 1.5K | one image | 0 | Sume | 0.02 | https://www.sume.com/pricing
+Seedream 5.5 | 2K | one image | 0 | Sume | 0.035 | https://www.sume.com/pricing
+Seedream 5.5 | 1K | one image | 0 | Sume | 0.02 | https://www.sume.com/pricing
+Seedance 2.5 | 480p | 8 | 0 | VidLab | 0.72 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 720p | 8 | 0 | VidLab | 1.68 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 1080p | 8 | 0 | VidLab | 4.16 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 480p | 8 | 8 | VidLab | 0.944 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 720p | 8 | 8 | VidLab | 2.4 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 1080p | 8 | 8 | VidLab | 5.44 | https://docs.vidlab.ai/pricing
+Seedance 2.5 Flash | 480p | 8 | 0 | VidLab | 0.68 | https://docs.vidlab.ai/pricing
+Seedance 2.5 Flash | 720p | 8 | 0 | VidLab | 1.48 | https://docs.vidlab.ai/pricing
+Veo 3.1 Fast | 720p | 8 | 0 | VidLab | 0.8 | https://docs.vidlab.ai/pricing
+Veo 3.1 Fast | 1080p | 8 | 0 | VidLab | 0.88 | https://docs.vidlab.ai/pricing
+Veo 3.1 Fast | 4K | 8 | 0 | VidLab | 2.32 | https://docs.vidlab.ai/pricing
+Seedance 2.0 | 480p | 8 | 0 | VidLab | 0.64 | https://docs.vidlab.ai/pricing
+Seedance 2.0 | 720p | 8 | 0 | VidLab | 1.2 | https://docs.vidlab.ai/pricing
+Seedance 2.0 | 1080p | 8 | 0 | VidLab | 3.2 | https://docs.vidlab.ai/pricing
+Seedance 2.0 | 4K | 8 | 0 | VidLab | 6.64 | https://docs.vidlab.ai/pricing
+Seedance 2.0 Fast | 480p | 8 | 0 | VidLab | 0.4 | https://docs.vidlab.ai/pricing
+Seedance 2.0 Fast | 720p | 8 | 0 | VidLab | 0.88 | https://docs.vidlab.ai/pricing
+Seedance 2.0 Mini | 480p | 8 | 0 | VidLab | 0.24 | https://docs.vidlab.ai/pricing
+Seedance 2.0 Mini | 720p | 8 | 0 | VidLab | 0.4 | https://docs.vidlab.ai/pricing
+MiniMax H3 | 768p | 8 | 0 | VidLab | 0.36 | https://docs.vidlab.ai/pricing
+MiniMax H3 | 2K | 8 | 0 | VidLab | 0.64 | https://docs.vidlab.ai/pricing
+Seedream 5.5 | 1K | one image | 0 | VidLab | 0.0192 | https://docs.vidlab.ai/pricing
+Seedream 5.5 | 1.5K | one image | 0 | VidLab | 0.0192 | https://docs.vidlab.ai/pricing
+Seedream 5.5 | 2K | one image | 0 | VidLab | 0.0336 | https://docs.vidlab.ai/pricing
+Nano Banana Pro | 1K | one image | 0 | VidLab | 0.04 | https://docs.vidlab.ai/pricing
+Nano Banana Pro | 2K | one image | 0 | VidLab | 0.04 | https://docs.vidlab.ai/pricing
+Nano Banana Pro | 4K | one image | 0 | VidLab | 0.08 | https://docs.vidlab.ai/pricing
+Seedance 2.5 | 480p | 8 | 0 | Replicate | 0.8224 | https://replicate.com/bytedance/seedance-2.5
+Seedance 2.5 | 720p | 8 | 0 | Replicate | 1.8496 | https://replicate.com/bytedance/seedance-2.5
+Seedance 2.5 | 480p | 8 | 0 | Kie.ai | 1.12 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 720p | 8 | 0 | Kie.ai | 2.52 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 1080p | 8 | 0 | Kie.ai | 6.32 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 480p | 8 | 0 | WaveSpeed | 1.44 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 720p | 8 | 0 | WaveSpeed | 2.88 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 1080p | 8 | 0 | WaveSpeed | 7.2 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 4K | 8 | 0 | WaveSpeed | 14.4 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 480p | 8 | 0 | fal | 1.764 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
+Seedance 2.5 | 720p | 8 | 0 | fal | 3.784 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
+Seedance 2.5 | 1080p | 8 | 0 | fal | 9.312 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
+Seedance 2.5 | 4K | 8 | 0 | fal | 14.72 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
+Seedance 2.5 | 480p | 8 | 0 | BytePlus | 0.824 | https://docs.byteplus.com/en/docs/modelark/model-pricing
+Seedance 2.5 | 720p | 8 | 0 | BytePlus | 1.848 | https://docs.byteplus.com/en/docs/modelark/model-pricing
+Seedance 2.5 | 1080p | 8 | 0 | BytePlus | 4.552 | https://docs.byteplus.com/en/docs/modelark/model-pricing
+Seedance 2.5 | 4K | 8 | 0 | BytePlus | 7.312 | https://docs.byteplus.com/en/docs/modelark/model-pricing
+Seedance 2.5 | 480p | 8 | 0 | OpenRouter | 0.8224 | https://openrouter.ai/blog/insights/seedance-2-5-review/
+Seedance 2.5 | 720p | 8 | 0 | OpenRouter | 1.84896 | https://openrouter.ai/blog/insights/seedance-2-5-review/
+Seedance 2.5 | 480p | 8 | 8 | Replicate | 3.4432 | https://replicate.com/bytedance/seedance-2.5
+Seedance 2.5 | 720p | 8 | 8 | Replicate | 7.7408 | https://replicate.com/bytedance/seedance-2.5
+Seedance 2.5 | 480p | 8 | 8 | Kie.ai | 1.36 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 720p | 8 | 8 | Kie.ai | 3.04 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 1080p | 8 | 8 | Kie.ai | 7.6 | https://kie.ai/seedance-2-5
+Seedance 2.5 | 480p | 8 | 8 | WaveSpeed | 1.76 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 720p | 8 | 8 | WaveSpeed | 3.52 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 1080p | 8 | 8 | WaveSpeed | 8.8 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 | 4K | 8 | 8 | WaveSpeed | 17.6 | https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video
+Seedance 2.5 Flash | 480p | 8 | 0 | fal | 1.076 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
+Seedance 2.5 Flash | 720p | 8 | 0 | fal | 2.4192 | https://fal.ai/learn/tools/how-to-access-seedance-2-5-on-fal
