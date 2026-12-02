@@ -27,6 +27,12 @@ export function imageBudget(model, rates, grid) {
   });
   const at2k=[...primary].sort((a,b)=>a.usd_per_output-b.usd_per_output);
   const difference=at2k[1].usd_per_output-at2k[0].usd_per_output;
+  const adjacent = model==='Nano Banana Pro' ? '2K' : '1.5K';
+  const samePrice = rows.filter(r=>r.resolution==='1K').filter(r=>
+    rows.some(other=>other.resolution===adjacent && other.provider===r.provider && other.usd_per_output===r.usd_per_output));
+  const sizeNote=samePrice.length ? '<h3>Which providers list the same price at 1K and '+adjacent+'?</h3><p>Both sizes have separate published entries. For this snapshot the following providers list the same price per image at either size: '+
+    samePrice.map(r=>r.provider+' ('+usd(r.usd_per_output)+')').join(', ')+
+    '. Compare the two named size entries in the <a href="https://api.beatapi.io/v1/pricing">BeatAPI price catalog</a>, <a href="https://vidlab.ai/v1/models">VidLab model catalog</a> and <a href="https://www.sume.com/pricing">Sume pricing table</a>.</p>' : '';
   const detail=model==='Nano Banana Pro'
     ? `<h3>When does the cheapest 2K quote make a material difference?</h3><p>The two lowest published rates are ${usd(at2k[0].usd_per_output)} on ${at2k[0].provider} and ${usd(at2k[1].usd_per_output)} on ${at2k[1].provider}. The gap is ${usd(difference)} per image. Switching between those two for 1,000 images changes the usage budget by ${money(difference*1000,2)}. If your final delivery needs 4K, compare the upgrade table below before choosing a provider on the basis of that small 2K difference.</p>`
     : `<h3>Which Seedream prices changed in this edition?</h3><p>During reconciliation, the public BeatAPI model page and gateway agreed on the current prices for 1K, 1.5K and 2K outputs. An older Markdown price snapshot differed. The main table incorporates the reconciled figures. If your spreadsheet still uses the earlier rates, check the <a href="@/changelog/">dated correction</a> before estimating the next batch. At 4K only Sume has a documented comparable row in this edition, so there is no multi-provider price range at that size.</p>`;
@@ -34,6 +40,7 @@ export function imageBudget(model, rates, grid) {
     <p>A completed 2K image is one billable unit in this table. Multiply the published unit price by the number of images your job returns. For a catalog with 25 products and four successful variations per product, use the 100-image column. If you need ten batches of that size, use the 1,000-image column. Both columns assume every output uses the stated model and size.</p>
     ${grid(['Provider','One 2K image','100 images','1,000 images'],budgets)}
     <p>The lowest estimate for a single image may be close to the next quote. Multiplying the unrounded unit prices shows how much that difference is worth at your volume. Keep the calculation in USD until the last step. Rounding a fractional-cent unit price to cents before multiplying can materially change the total for a thousand images.</p>
+    ${sizeNote}
     ${detail}
     <h2>What does upgrading a 2K image to 4K cost?</h2>
     <p>Compare both sizes within the same provider. The last column shows the extra usage for delivering 100 images at 4K instead of 2K. This comparison includes only providers with both prices in the snapshot. A missing 4K quote says nothing about what a provider might offer through a different route or a negotiated plan.</p>
@@ -66,6 +73,8 @@ export function videoNotes(model, rates, resolution, grid) {
     const plain = baseline.find(r=>r.provider===ref.provider);
     return plain ? '<li>'+ref.provider+' · '+usd(plain.usd_per_output)+' without reference footage and '+usd(ref.usd_per_output)+' with eight seconds of reference.</li>' : '';
   }).join('');
+  const unquoted=baseline.filter(r=>!refs.some(ref=>ref.provider===r.provider)).map(r=>r.provider);
+  const coverage=refs.length && unquoted.length ? '<p>At '+resolution+', the reference table includes '+refs.map(r=>r.provider).join(', ')+'. This edition has no matched eight-second reference quote for '+unquoted.join(', ')+'. A provider may support the input without publishing a comparable price.</p>' : '';
   let specComparison;
   if (peer) {
     const peerRows=rates.filter(r=>r.model===peer[0] && r.resolution===resolution && !r.reference_seconds);
@@ -87,7 +96,7 @@ export function videoNotes(model, rates, resolution, grid) {
       grid(['Resolution','Provider count','Lowest indexed clip estimate','100 clips'],tiers);
   }
   const extra = model==='Seedance 2.5' ? '<a href="@/audits/openrouter/">OpenRouter’s credit purchase fee</a> applies when funding that provider’s wallet.' : '';
-  return specComparison + (refCosts ? '<h3>What changes at '+resolution+' when I supply footage?</h3><ul>'+refCosts+'</ul>' : '') +
+  return specComparison + (refCosts ? '<h3>What changes at '+resolution+' when I supply footage?</h3><ul>'+refCosts+'</ul>'+coverage : '') +
     (peer ? '<p>If your request uses a different model ID, check the <a href="@/models/'+peer[1]+'/">'+peer[0]+' rate sheet</a> before using this estimate. The <a href="@/compare/beatapi-vs-sume/">BeatAPI and Sume comparison</a> illustrates list and promotional prices specifically for Seedance 2.5.</p>' : '') +
     '<p>For checkout costs, read the '+doc+' and <a href="@/audits/vidlab/">VidLab wallet terms</a>. '+extra+'</p>';
 }
