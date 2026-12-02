@@ -15,7 +15,7 @@ function result(a, b) {
 
 function cell(row) {
   return '<b>' + usd(row.usd_per_output) + '</b><small>' +
-    money(row.usd_per_output / row.output_seconds, 7) + ' / output s</small>';
+    money(row.usd_per_output / row.output_seconds, 7) + ' per second of output</small>';
 }
 
 function comparisonTable(provider, pairs) {
