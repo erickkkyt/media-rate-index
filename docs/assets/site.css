@@ -30,3 +30,5 @@
   .comparison th[scope=row] a{display:inline-flex;min-height:44px;align-items:center}
   .comparison td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.82em}
 }
+.trail{max-width:850px;margin:22px auto 0;display:flex;gap:.6rem;align-items:center;font-size:.88rem;color:var(--muted)}
+.trail + .article{margin-top:18px}

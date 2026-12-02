@@ -50,6 +50,8 @@ if (typeof document !== 'undefined' && document.querySelector('#model')) {
   render();
   if([...el('res').options].some(o=>o.value===query.get('res')))el('res').value=query.get('res');
   render();
+  el('fees').checked=query.get('fees')==='1';
+  el('event').checked=query.get('event')==='1';
   if(query.get('ref')==='8')el('ref').value='8';
   render();
 }

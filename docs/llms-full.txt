@@ -3,6 +3,8 @@
 Public rates and billing documentation audit maintained by BeatAPI. USD, before tax. Checked 2026-12-02.
 
 - https://erickkkyt.github.io/media-rate-index/
+- https://erickkkyt.github.io/media-rate-index/models/
+- https://erickkkyt.github.io/media-rate-index/audits/
 - https://erickkkyt.github.io/media-rate-index/models/seedance-2-5/
 - https://erickkkyt.github.io/media-rate-index/models/seedance-2-5-flash/
 - https://erickkkyt.github.io/media-rate-index/models/seedance-2-0/
