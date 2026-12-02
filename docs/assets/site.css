@@ -15,3 +15,16 @@
   #rows td[data-label]::before{content:attr(data-label);color:var(--muted);font:11px var(--mono);display:block}
   .controls input,.controls select,.check{min-height:44px}
 }
+
+.workloads dt{font-weight:650;margin-top:1em}.workloads dd{margin:.25em 0 0}
+.comparison small{display:block;color:var(--muted);font-size:.85em}
+@media(max-width:620px){
+  .comparison table,.comparison tbody{display:block}
+  .comparison thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .comparison tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .comparison th[scope=row],.comparison td{border:0;white-space:normal;padding:0}
+  .comparison th[scope=row],.comparison td:last-child{grid-column:1/-1}
+  .comparison th[scope=row]{background:transparent}
+  .comparison th[scope=row] a{display:inline-flex;min-height:44px;align-items:center}
+  .comparison td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.82em}
+}
