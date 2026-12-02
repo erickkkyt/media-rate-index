@@ -63,6 +63,16 @@ const related = {
   'Seedance 2.0 Fast': ['Seedance 2.0 Mini','seedance-2-0-mini'],
   'Seedance 2.0 Mini': ['Seedance 2.0','seedance-2-0']
 };
+export function referenceCoverage(rows) {
+  const providers=[...new Set(rows.map(row=>row.provider))];
+  const entries=providers.map(provider=>{
+    const sizes=rows.filter(row=>row.provider===provider && row.reference_seconds===8)
+      .map(row=>row.resolution).sort((a,b)=>dimension(a)-dimension(b));
+    return '<li>'+provider+' · '+(sizes.length?sizes.join(', '):'No comparable reference quote in this snapshot')+'</li>';
+  });
+  return '<details><summary>Reference quote coverage by provider and resolution</summary><ul>'+entries.join('')+'</ul><p>Coverage is limited to documented quotes for this eight-second output and eight-second input, regardless of other jobs a provider may support.</p></details>';
+}
+
 export function videoNotes(model, rates, resolution, grid) {
   const rows = rates.filter(r => r.model===model);
   const doc = '<a href="@/audits/sume/">Sume funding terms</a>';
